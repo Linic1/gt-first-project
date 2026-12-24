@@ -16,6 +16,8 @@ public class BorrowRecord extends BaseEntity {
     private java.time.LocalDateTime returnApplyAt;
     private java.time.LocalDateTime actualReturnAt;
     private Integer renewCount;
+    /** 续借待审批的目标应还时间（列 renew_expected_return_at，需 schema 加列）；审批通过后写入 expectedReturnAt 并清空。 */
+    private java.time.LocalDateTime renewExpectedReturnAt;
     private String purpose;
     private String rejectReason;
 
@@ -37,6 +39,8 @@ public class BorrowRecord extends BaseEntity {
     public void setReturnApplyAt(java.time.LocalDateTime returnApplyAt) { this.returnApplyAt = returnApplyAt; }
     public java.time.LocalDateTime getActualReturnAt() { return actualReturnAt; }
     public void setActualReturnAt(java.time.LocalDateTime actualReturnAt) { this.actualReturnAt = actualReturnAt; }
+    public java.time.LocalDateTime getRenewExpectedReturnAt() { return renewExpectedReturnAt; }
+    public void setRenewExpectedReturnAt(java.time.LocalDateTime renewExpectedReturnAt) { this.renewExpectedReturnAt = renewExpectedReturnAt; }
     public Integer getRenewCount() { return renewCount; }
     public void setRenewCount(Integer renewCount) { this.renewCount = renewCount; }
     public String getPurpose() { return purpose; }
