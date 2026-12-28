@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netops-insight"
+version = "1.0.0"
+description = "智能运维日志分析与巡检平台 — zero-dependency Python log analytics & async inspection"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Nong Lin" }]
+keywords = ["ops", "log-analysis", "asyncio", "monitoring", "sre"]
+dependencies = []
+
+[project.scripts]
+netops = "netops.cli:main"
+
+[tool.setuptools]
+packages = ["netops"]

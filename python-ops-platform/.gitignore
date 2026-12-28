@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+output/
+report.md
+report.html
+.venv/

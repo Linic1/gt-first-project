@@ -231,6 +231,12 @@ cd frontend && npm install && npm run dev
 | [docs/部署说明.md](docs/部署说明.md) | 环境、建库、两种部署方式、常见问题 |
 | [docs/测试记录.md](docs/测试记录.md) | 18 条边界用例与实跑验证记录 |
 
+## 同仓库 Python 项目
+
+| 项目 | 说明 |
+| --- | --- |
+| [NetOps Insight — 智能运维日志分析与巡检平台](python-ops-platform/README.md) | 零依赖 Python：双格式日志流式解析、滑动窗口/Z-score 异常检测、asyncio 并发巡检（HTTP/TCP/DNS）、Markdown/HTML 报告，22 个单元测试全过，`python -m netops demo` 一键演示 |
+
 ## 作者
 
 **农林** · 2027 届应届本科 · 云南工商学院 计算机科学与技术
